@@ -1,0 +1,4 @@
+interface:
+  display_name: "A 股股票筛选"
+  short_description: "按行业主题筛选A股候选标的并做财务估值动量风控排序"
+  default_prompt: "Use $a-share-stock-screener to rank A-share candidates for a given industry theme with evidence and risk checks."
